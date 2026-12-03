@@ -1,4 +1,4 @@
-# E-commerce shop
+# eccomerce-dev
 
 A React storefront with a Node.js API. Browse products, manage a cart, choose delivery options, and place orders.
 
