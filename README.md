@@ -104,6 +104,4 @@ The ZIP also includes the backend routes, models, and images. Keep the generated
 
 The default SQLite file lives on the server instance and is excluded from deployment ZIPs. For order data that must survive instance replacement, the backend also supports an external MySQL or PostgreSQL database. See the [database configuration](backend/models/index.js).
 
-## Credits
-
-Built while following the SuperSimpleDev React course using the [course e-commerce backend](https://github.com/SuperSimpleDev/ecommerce-backend-ai).
+Done by Sourav Kumar Nayak
